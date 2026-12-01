@@ -1,0 +1,4 @@
+Distance Metric,Distance Calculation Time (seconds),Clustering Time (seconds),Total Time (seconds)
+Euclidean,0.003235,0.018823,0.022058
+Manhattan,0.000391,0.000448,0.000839
+Cosine,0.00051,0.000682,0.001192

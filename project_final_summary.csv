@@ -1,0 +1,4 @@
+Distance Metric,Silhouette Score,Number of Clusters,Images Analysed,Distance Calculation Time (seconds),Clustering Time (seconds),Total Time (seconds)
+Cosine,0.5564,3,30,0.00051,0.000682,0.001192
+Manhattan,0.4987,3,30,0.000391,0.000448,0.000839
+Euclidean,0.473,3,30,0.003235,0.018823,0.022058

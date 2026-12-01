@@ -1,0 +1,4 @@
+Distance Metric,Silhouette Score,Number of Clusters,Images Analysed
+Cosine,0.5564,3,30
+Manhattan,0.4987,3,30
+Euclidean,0.473,3,30
